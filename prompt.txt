@@ -1,0 +1,4 @@
+Bitcoin Prediction Price Tomorrow — entry for bounty u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe.
+Formula: one definite price call for the 6 December close plus two sentences of concrete reasoning, built to the house judge's brief (definite call, concrete levels, cause-to-price chain, named invalidation, tight wording).
+Entry: "Bitcoin closes 6 December at $55,150. The flush bottomed at $52,000 and broke $57,300 support, so a 61.8% retrace of that $5,300 range lands at $55,275. Wrong if $52,000 breaks; then $50,800 follows." (199 chars, within the 1–280 gate)
+Program: main.py writes this text to entry.txt in MAKEFUN_OUTPUT_DIR (or /output), stdlib only.
